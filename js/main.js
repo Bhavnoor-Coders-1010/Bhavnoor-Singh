@@ -128,7 +128,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const typewriterEl = document.querySelector('.hero-role .typewriter-text');
   if (typewriterEl) {
     const roles = [
-      'Computer Science Engineer',
+      'Computer Science Undergraduate',
       'Deep Learning Researcher',
       'Brain-Computer Interface Developer',
       'Full-Stack Builder',
